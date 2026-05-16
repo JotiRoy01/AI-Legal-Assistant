@@ -7,7 +7,7 @@ name = "ai_legal_assistant"
 version = "0.1.0"
 description = "Grounded legal drafting system"
 authors = [
-    {name="Your Name"}
+    {name="Joti Roy"}
 ]
 requires-python = ">=3.10"
 
